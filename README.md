@@ -1,78 +1,103 @@
-<h1 align="center">Hey there! 👋 I'm Daniel</h1>
+<!--
+  GitHub profile README
+  Paste into: https://github.com/danielpanda/danielpanda → README.md
+  Tone: hireable · studio proof · light personality · work projects only
+-->
 
-<p align="center">
-  <a href="https://daniel-simorangkir.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://github.com/danielpanda">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;Mobile+Engineering+Enthusiast;Flutter+%7C+React+Native+%7C+Go;Building+Ideas+Into+Reality" alt="Typing SVG" />
-</p>
+# Daniel Simorangkir
+
+**Mobile Engineer** (Flutter · React Native)  
+Jakarta, Indonesia · open to full-time and contract roles
+
+Founder of [TaDaima Project](https://tadaimaproject.cfd/) — a small studio where I ship mobile and full-stack products for real users
+
+<br />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://daniel-simorangkir.vercel.app/)
+[![TaDaima](https://img.shields.io/badge/TaDaima_Studio-1F6FEB?style=for-the-badge)](https://tadaimaproject.cfd/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-p-simorangkir/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielsimorangkir47@gmail.com)
+
+</div>
 
 ---
 
-## 🚀 About Me
+### Summary
 
-```javascript
-const daniel = {
-    location: "Indonesia 🇮🇩",
-    role: "Full-Stack Developer",
-    passion: "Mobile Engineering",
-    favoriteFramework: "Flutter 💙",
-    motto: "Build fast, iterate often, ship quickly"
-};
+I build production mobile apps — mostly **Flutter**, also **React Native** — and the web / backend pieces around them when the product needs it (Next.js, Vue, Go, Node).
+
+I like owning the path from messy requirements to something people can tap, call, and trust in production. Through **TaDaima Project** I’ve shipped enterprise telecom / contact-center work and smaller studio products end-to-end (apps, APIs, R2 / S3 storage, Vercel / Netlify / Hostinger deploys).
+
+**Looking for:** Mobile Engineer · Flutter Engineer · Full-stack mobile roles
+
+---
+
+### Selected experience
+
+Work projects only.
+
+| Project | Platform | Notes |
+| :--- | :--- | :--- |
+| **[OmniX Mobile](https://tadaimaproject.cfd/work/omnix-mobile/)** | Flutter | Omnichannel agent workspace for contact-center customer interactions |
+| **[myIndiHome](https://tadaimaproject.cfd/work/myindihome/)** | React Native | Telkomsel enterprise self-service for IndiHome subscribers |
+| **[Sobat IndiHome](https://tadaimaproject.cfd/work/sobat-indihome/)** | React Native | Field companion for IndiHome technicians — work orders, visits, install workflows |
+| **VoIP SDK integration** | Mobile | Integrated VoIP SDK into production mobile clients for voice calling |
+| **Video Call SDK integration** | Mobile | Integrated video-call SDK for in-app realtime video sessions |
+| **CPaaS Portal** | Web | Web portal for CPaaS configuration, monitoring, and operator workflows |
+
+More case studies: [tadaimaproject.cfd/work](https://tadaimaproject.cfd/work/)
+
+---
+
+### Skills
+
+```text
+Mobile       Flutter · Dart · React Native · TypeScript
+Web          Next.js · React · Vue · Tailwind CSS
+Desktop      Electron · Tauri
+Backend      Go · Node.js
+Data         PostgreSQL · Neon · Supabase · Firebase
+Storage      Cloudflare R2 · AWS S3
+Deploy       Vercel · Netlify · Hostinger
+Practices    Git · CI-friendly workflows · Figma handoff
 ```
 
-I spend most of my time building things **end-to-end**, but the place I enjoy the most is the **mobile frontend**—especially when working with Flutter.
-
-Whenever a new idea comes to mind, I like turning it into a functional product, refining it through code, and **shipping it as quickly as possible**.
-
----
-
-## 🛠️ Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,typescript,go,supabase,postgres,firebase,git,vscode" />
-</p>
-
-| Category | Technologies |
-|----------|-------------|
-| 📱 Mobile | Flutter, React Native, Dart |
-| 🌐 Backend | Go, Node.js, Supabase |
-| 🗄️ Database | PostgreSQL, Firebase |
-| 🔧 Tools | Git, VS Code, Figma |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=danielpandaa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=danielpandaa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,react,vue,typescript,nextjs,electron,tauri,go,nodejs,postgres,supabase,firebase,aws,cloudflare,vercel,netlify,git,figma" alt="Skills" />
 </p>
 
 ---
 
-## ⚡ Fun Facts
+### Studio
 
-- ☕ I drink coffee **every single day**
-- 🎮 Gamer at heart (mostly **Dota 2**)
-- 🎬 Anime enthusiast
-- 💡 Always building whatever sparks my curiosity
+**[TaDaima Project](https://tadaimaproject.cfd/)** is my independent studio. It’s how I stay close to the full product loop — scoping with clients, shipping apps, and keeping them alive after launch — not only tickets inside one employer codebase.
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=danielpandaa&color=6C63FF&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</p>
+### Contact
 
-<p align="center">
-  <b>💬 Feel free to reach out if you want to collaborate or just chat about tech!</b>
-</p>
+| Channel | Link |
+| :--- | :--- |
+| Email | [danielsimorangkir47@gmail.com](mailto:danielsimorangkir47@gmail.com) |
+| LinkedIn | [linkedin.com/in/daniel-p-simorangkir](https://www.linkedin.com/in/daniel-p-simorangkir/) |
+| Portfolio | [daniel-simorangkir.vercel.app](https://daniel-simorangkir.vercel.app/) |
+| Studio | [tadaimaproject.cfd](https://tadaimaproject.cfd/) |
+
+Resume: [daniel-simorangkir.vercel.app/resume.pdf](https://daniel-simorangkir.vercel.app/resume.pdf)
+
+If you’re hiring for mobile or want to talk shop about Flutter / RN / CPaaS integrations — email or LinkedIn is best.
+
+---
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=danielpanda&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=danielpanda&theme=dark&hide_border=true" alt="GitHub streak" height="165" />
+
+<br /><br />
+
+**Open to Mobile Engineer roles** · [Email](mailto:danielsimorangkir47@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daniel-p-simorangkir/) · [Work](https://tadaimaproject.cfd/work/)
+
+</div>
